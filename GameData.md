@@ -1,0 +1,1 @@
+The game data member should contain all the information needed by the game required to restart the game and bring it to its current state. 
