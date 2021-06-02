@@ -8,6 +8,7 @@ npm install ts-card-games
 
 starting a new Game
 ```
+import {Hearts, HeartsPlayer} from 'ts-card'games'
 const game = new Hearts("Hearts1");
 ```
 initializing the players
