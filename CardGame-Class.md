@@ -22,7 +22,7 @@ drops player from current game. If game is active, it will be put into player mi
 
 ## What needs to be implemented in Child Class
 
-### gameData
+### [gameData](https://github.com/andreasmwenzel/ts-card-games/wiki/GameData)
 
 protected object that extends CardGameData that includes all data needed to bring the game back into its current state. Games can be started by passing an object to the constructor that matches up to everything in gameData. The child class constructor must also take additional gameData 
 
@@ -37,6 +37,4 @@ protected method that starts the game. This method must update GameState to the 
 ### game actions
 
 each game action needs to be a public function.
-
-## Usage
 
