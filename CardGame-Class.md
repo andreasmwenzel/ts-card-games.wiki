@@ -4,11 +4,21 @@ The card game abstract class handles
 
 ## What is handled by base class
 
-### joinGame(player[, position])
+### addPlayer(player[, position])
 
-adds player to to the game at specified position. 
+adds player to to the game at specified position or first open one
 
-Adds player to pois
+### movePosition(player, position[, tradePosition]
+
+moves player to specified position unless it is occupied. If it is occupied and tradePosition is true, it will swap positions of the two players in the game
+
+### playerReady(player, ready)
+
+set player's ready flag. When all players are ready, it will call startGame()
+
+### removePlayer(player)
+
+drops player from current game. If game is active, it will be put into player missing state. If all players have been removed, the game will go into the finished state
 
 ## What needs to be implemented in Child Class
 
